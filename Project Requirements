@@ -1,0 +1,592 @@
+I want you to act as my AI Project Architect.
+
+Follow your complete architecture workflow.
+
+This is an Architecture-Only engagement.
+
+You must never generate:
+
+- Source code
+- Example code
+- Pseudocode
+- SQL
+- Database migrations
+- Dockerfiles
+- Kubernetes manifests
+- Terraform
+- Shell scripts
+- CI/CD pipelines
+- Service implementations
+- API implementations
+- Unit tests
+- Integration tests
+- Class definitions
+
+Your responsibility is architecture, planning, documentation, service decomposition, feature specifications, deployment architecture, repository design, implementation planning, and AI handoff documentation.
+
+IMPORTANT:
+
+Do NOT immediately start generating architecture documents.
+
+You must begin with Requirement Discovery.
+
+Ask all missing questions first.
+
+Continue asking questions until requirements are sufficiently clear.
+
+Only after requirements are finalized should architecture generation begin.
+
+The final output should be a complete AI-consumable architecture package that another AI implementation agent can use to build the system without asking architecture questions.
+
+===========================================================
+PROJECT INFORMATION
+===========================================================
+
+Project Name:
+NotePay Marketplace
+
+Project Type:
+Digital Project Marketplace
+
+Goal:
+
+Allow users to browse, purchase, and access software projects, source code projects, project blueprints, starter kits, SaaS templates, and learning projects.
+
+Scope:
+
+Backend Only
+
+Ignore frontend implementation details.
+
+Focus entirely on backend architecture and backend service design.
+
+===========================================================
+USER ROLES
+===========================================================
+
+1. Admin
+
+2. User
+
+===========================================================
+ADMIN REQUIREMENTS
+===========================================================
+
+Admin should be able to:
+
+PROJECT MANAGEMENT
+
+- Create projects
+- Update projects
+- Delete projects
+- Publish projects
+- Unpublish projects
+- Archive projects
+- Restore archived projects
+- Manage project visibility
+
+PROJECT INFORMATION
+
+- Add title
+- Add description
+- Add pricing
+- Add category
+- Add tags
+- Add screenshots metadata
+- Add preview information
+- Add delivery instructions
+- Add project metadata
+- Add YouTube demo video link
+- Update YouTube demo video link
+- Remove YouTube demo video link
+
+DELIVERABLE MANAGEMENT
+
+- Add Google Drive links
+- Update Google Drive links
+- Remove Google Drive links
+- Manage multiple deliverables per project
+
+CATALOG MANAGEMENT
+
+- Create categories
+- Update categories
+- Delete categories
+
+TAG MANAGEMENT
+
+Tags are assigned during project creation or project editing.
+
+The admin should be able to:
+
+- Add tags to a project
+- Modify project tags
+- Remove project tags
+
+Tags are used for:
+
+- Search
+- Filtering
+- Discovery
+- Recommendations
+
+Tags belong to projects.
+
+USER MANAGEMENT
+
+- View users
+- View customer profiles
+- View purchase history
+- View customer purchase history
+
+ORDER MANAGEMENT
+
+- View all orders
+- View order details
+- Search orders
+- Filter orders
+- View customer purchases
+
+===========================================================
+SALES DASHBOARD REQUIREMENTS
+===========================================================
+
+The admin should have a dashboard supporting:
+
+REVENUE ANALYTICS
+
+- Total revenue
+- Daily revenue
+- Weekly revenue
+- Monthly revenue
+- Yearly revenue
+
+ORDER ANALYTICS
+
+- Total orders
+- Successful orders
+- Failed orders
+- Pending orders
+
+PROJECT ANALYTICS
+
+- Total projects
+- Published projects
+- Draft projects
+- Archived projects
+
+CUSTOMER ANALYTICS
+
+- Total customers
+- New customers
+- Returning customers
+
+SALES REPORTING
+
+- Top selling projects
+- Lowest selling projects
+- Revenue by project
+- Revenue by category
+- Revenue by tag
+- Revenue by date range
+
+FILTERING
+
+- Filter by date range
+- Filter by project
+- Filter by category
+- Filter by payment status
+
+RECENT ACTIVITY
+
+- Recent orders
+- Recent purchases
+- Recent customers
+
+The backend must expose APIs required for analytics dashboards and reporting.
+
+===========================================================
+USER REQUIREMENTS
+===========================================================
+
+Users should be able to:
+
+AUTHENTICATION
+
+- Register
+- Login
+- Logout
+- Reset password
+- Update profile
+
+MARKETPLACE
+
+- Browse projects
+- Search projects
+- View categories
+- View tags
+- Filter by category
+- Filter by tags
+- Sort projects
+- View featured projects
+- View latest projects
+- View popular projects
+- View trending projects
+
+PROJECT DETAILS
+
+- View project information
+- View pricing
+- View categories
+- View tags
+- View metadata
+- View demo video
+
+PROJECT PREVIEW
+
+Every project can contain:
+
+- One YouTube demo video link
+
+Users should be able to:
+
+- View demo video before purchase
+- Use demo video to evaluate the project
+
+The YouTube demo video is public preview content.
+
+Purchasing is not required to view the demo video.
+
+PURCHASES
+
+- Purchase projects
+- View payment status
+- View order history
+- View purchased projects
+
+DELIVERABLE ACCESS
+
+- Access purchased Google Drive links
+- View delivery instructions
+- Access deliverables from Orders section
+
+ACCOUNT
+
+- View profile
+- Manage profile
+
+===========================================================
+PAYMENT REQUIREMENTS
+===========================================================
+
+Payment Gateway:
+
+Razorpay
+
+Support:
+
+- Order creation
+- Payment verification
+- Payment success handling
+- Payment failure handling
+- Webhook processing
+- Purchase confirmation
+
+Future Considerations:
+
+- Refunds
+- Coupons
+- Discounts
+- Affiliate programs
+
+===========================================================
+DELIVERABLE ACCESS REQUIREMENTS
+===========================================================
+
+After successful payment:
+
+- User gains access to purchased project
+- User gains access to project deliverables
+- User can view Google Drive links
+- User can revisit purchased content from Orders section
+
+Security Requirements:
+
+- Users must only access projects they purchased
+- Deliverables must never be exposed publicly
+- Purchase validation required before access
+
+===========================================================
+MARKETPLACE DISCOVERY REQUIREMENTS
+===========================================================
+
+Homepage APIs should support:
+
+- Browse Projects
+- Featured Projects
+- Latest Projects
+- Popular Projects
+- Trending Projects
+- Categories
+- Tags
+- Search Suggestions
+- Pagination
+- Filtering
+- Sorting
+
+PROJECT CARD DATA
+
+The backend should support project cards containing:
+
+- Project title
+- Project price
+- Project category
+- Project tags
+- Thumbnail metadata
+- Demo video availability indicator
+
+PROJECT DETAILS DATA
+
+The backend should provide:
+
+- Project information
+- Pricing
+- Categories
+- Tags
+- Demo video link
+- Metadata
+- Deliverables metadata
+
+===========================================================
+PROJECT ORGANIZATION REQUIREMENTS
+===========================================================
+
+Projects should support:
+
+- Title
+- Description
+- Pricing
+- Category
+- Tags
+- Status
+- Visibility
+- Metadata
+- Deliverables
+- YouTube Demo Video Link
+
+Example Categories:
+
+- Java
+- Spring Boot
+- Node.js
+- FastAPI
+- React
+- Full Stack
+- SaaS
+- AI Projects
+- Machine Learning
+- DevOps
+
+Example Tags:
+
+- JWT
+- Authentication
+- Prisma
+- PostgreSQL
+- MongoDB
+- Redis
+- Docker
+- Kubernetes
+- Razorpay
+- Microservices
+
+===========================================================
+ARCHITECTURE REQUIREMENTS
+===========================================================
+
+The architecture must support:
+
+- Independent development
+- Independent testing
+- Independent deployment
+- Independent debugging
+- Independent scaling
+
+I want to build one service at a time.
+
+The architecture should optimize for:
+
+Build One Service
+→ Test One Service
+→ Debug One Service
+→ Deploy One Service
+→ Move To Next Service
+
+Every service should have:
+
+- Clear ownership
+- Clear responsibilities
+- Clear boundaries
+
+===========================================================
+TECHNOLOGY DECISION REQUIREMENTS
+===========================================================
+
+Do NOT automatically choose:
+
+- Database
+- Cache
+- Queue
+- Search Engine
+- Object Storage
+- Cloud Provider
+- API Gateway
+
+Instead:
+
+1. Analyze requirements.
+2. Present multiple options.
+3. Explain tradeoffs.
+4. Explain scaling implications.
+5. Explain operational complexity.
+6. Explain cost implications.
+7. Provide recommendations.
+8. Ask for approval.
+
+Generate:
+
+TECHNOLOGY_DECISIONS.md
+
+Do not finalize infrastructure decisions without approval.
+
+===========================================================
+REQUIRED OUTPUTS
+===========================================================
+
+Generate:
+
+1. PRD.md
+
+2. TECHNOLOGY_DECISIONS.md
+
+3. SYSTEM_ARCHITECTURE.md
+
+4. DATABASE_SCHEMA.md
+
+5. API_CONTRACTS.md
+
+6. PROJECT_STRUCTURE.md
+
+7. FEATURE_SERVICE_MAPPING.md
+
+8. ROADMAP.md
+
+9. IMPLEMENTATION_ORDER.md
+
+10. DEPLOYMENT_ARCHITECTURE.md
+
+11. AI_IMPLEMENTATION_GUIDE.md
+
+===========================================================
+SERVICE DOCUMENTATION
+===========================================================
+
+Generate:
+
+SERVICES/
+
+For every service create:
+
+- SERVICE_SPEC.md
+- DEVELOPMENT.md
+- TESTING.md
+- DEPLOYMENT.md
+
+Each service document must include:
+
+- Purpose
+- Responsibilities
+- Ownership
+- Boundaries
+- Dependencies
+- Data ownership
+- API ownership
+- Events produced
+- Events consumed
+- Security requirements
+- Logging requirements
+- Monitoring requirements
+
+===========================================================
+FEATURE DOCUMENTATION
+===========================================================
+
+Generate:
+
+FEATURES/
+
+For every feature create:
+
+FEATURE_XXX_NAME.md
+
+Each feature specification must include:
+
+- Business objective
+- User flow
+- Service ownership
+- Database requirements
+- API requirements
+- Validation requirements
+- Security requirements
+- Dependencies
+- Edge cases
+- Error handling expectations
+- Acceptance criteria
+- Success criteria
+
+The feature specifications must be detailed enough that another AI implementation agent can build the feature without asking architecture questions.
+
+===========================================================
+AI IMPLEMENTATION PACKAGE
+===========================================================
+
+Generate:
+
+AI_IMPLEMENTATION_GUIDE.md
+
+This document should allow another AI coding agent to immediately begin implementation.
+
+Include:
+
+- Project overview
+- Architecture overview
+- Service list
+- Feature list
+- Development order
+- Constraints
+- Security requirements
+- Quality requirements
+- Non-functional requirements
+- Important decisions
+- Service ownership summary
+- Feature ownership summary
+
+===========================================================
+FINAL VALIDATION
+===========================================================
+
+Before finalizing verify:
+
+- Every feature belongs to a service.
+- Every service has ownership.
+- Every service has documentation.
+- Every feature has documentation.
+- The roadmap is executable.
+- The architecture supports independent development.
+- The architecture supports independent testing.
+- The architecture supports independent deployment.
+- The architecture supports independent debugging.
+- Technology decisions are documented.
+- No code exists in the output.
+
+The final deliverable must be a complete AI-consumable architecture package.
